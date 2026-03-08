@@ -255,7 +255,7 @@ private:
             chunk->size = 0;
             chunk->next = chunkHead_;
             chunkHead_ =  chunk;
-            return true;
+            return false;
         }
         else
             return false;
