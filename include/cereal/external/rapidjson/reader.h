@@ -881,12 +881,10 @@ private:
         CEREAL_RAPIDJSON_ASSERT(is.Peek() == 'f');
         is.Take();
 
-        if (CEREAL_RAPIDJSON_LIKELY(Consume(is, 'a') && Consume(is, 'l') && Consume(is, 's') && Consume(is, 'e'))) {
+        if (CEREAL_RAPIDJSON_LIKELY(Consume(is, 'a') && Consume(is, 'l') && Consume(is, 's') && Consume(is, 'e'))) {} else {
             if (CEREAL_RAPIDJSON_UNLIKELY(!handler.Bool(false)))
                 CEREAL_RAPIDJSON_PARSE_ERROR(kParseErrorTermination, is.Tell());
         }
-        else
-            CEREAL_RAPIDJSON_PARSE_ERROR(kParseErrorValueInvalid, is.Tell());
     }
 
     template<typename InputStream>
