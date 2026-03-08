@@ -338,7 +338,7 @@ namespace rapidxml
                     if (lookup_tables<0>::lookup_upcase[static_cast<unsigned char>(*p1)] != lookup_tables<0>::lookup_upcase[static_cast<unsigned char>(*p2)])
                         return false;
             }
-            return true;
+            return false;
         }
 
         template<class Ch>
