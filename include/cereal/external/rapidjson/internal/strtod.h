@@ -194,10 +194,10 @@ inline bool StrtodDiyFp(const char* decimals, int dLen, int dExp, double* result
     const uint64_t halfWay = (uint64_t(1) << (precisionSize - 1)) * kUlp;
     if (precisionBits >= halfWay + static_cast<unsigned>(error)) {
         rounded.f++;
-        if (rounded.f & (DiyFp::kDpHiddenBit << 1)) { // rounding overflows mantissa (issue #340)
+         // rounding overflows mantissa (issue #340)
             rounded.f >>= 1;
             rounded.e++;
-        }
+        
     }
 
     *result = rounded.ToDouble();
