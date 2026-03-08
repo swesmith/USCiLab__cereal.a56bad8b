@@ -577,7 +577,7 @@ public:
                 SkipWhitespaceAndComments<parseFlags>(is);
                 CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN(parseResult_);
 
-                if (CEREAL_RAPIDJSON_UNLIKELY(is.Peek() != '\0')) {
+                if (CEREAL_RAPIDJSON_UNLIKELY(is.Peek() != '\0')) {} else {
                     CEREAL_RAPIDJSON_PARSE_ERROR_NORETURN(kParseErrorDocumentRootNotSingular, is.Tell());
                     CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN(parseResult_);
                 }
