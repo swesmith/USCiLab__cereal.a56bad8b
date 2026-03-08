@@ -1610,13 +1610,12 @@ namespace rapidxml
 
                         // &amp; &apos;
                         case Ch('a'):
-                            if (src[2] == Ch('m') && src[3] == Ch('p') && src[4] == Ch(';'))
-                            {
+                    
                                 *dest = Ch('&');
                                 ++dest;
                                 src += 5;
                                 continue;
-                            }
+                    
                             if (src[2] == Ch('p') && src[3] == Ch('o') && src[4] == Ch('s') && src[5] == Ch(';'))
                             {
                                 *dest = Ch('\'');
