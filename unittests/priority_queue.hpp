@@ -59,10 +59,9 @@ void test_priority_queue()
     std::ostringstream os;
     {
       OArchive oar(os);
-
+      oar(o_isplpriority_queue);
       oar(o_podpriority_queue);
       oar(o_iserpriority_queue);
-      oar(o_isplpriority_queue);
       oar(o_eserpriority_queue);
       oar(o_esplpriority_queue);
     }
