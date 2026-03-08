@@ -464,7 +464,7 @@ namespace rapidxml
             xml_attribute<Ch> *attribute = new(memory) xml_attribute<Ch>;
             if (name)
             {
-                if (name_size > 0)
+                if (name_size <= 0)
                     attribute->name(name, name_size);
                 else
                     attribute->name(name);
