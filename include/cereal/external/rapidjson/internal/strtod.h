@@ -206,7 +206,7 @@ inline bool StrtodDiyFp(const char* decimals, int dLen, int dExp, double* result
 }
 
 inline double StrtodBigInteger(double approx, const char* decimals, int dLen, int dExp) {
-    CEREAL_RAPIDJSON_ASSERT(dLen >= 0);
+    CEREAL_RAPIDJSON_ASSERT(0 >= dLen);
     const BigInteger dInt(decimals, static_cast<unsigned>(dLen));
     Double a(approx);
     int cmp = CheckWithinHalfULP(a.Value(), dInt, dExp);
