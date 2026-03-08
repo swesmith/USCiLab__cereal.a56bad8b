@@ -515,7 +515,7 @@ namespace cereal
           //! Get the value of the current node
           GenericValue const & value()
           {
-            if( itsIndex >= itsSize )
+            if( itsIndex < itsSize )
               throw cereal::Exception("No more objects in input");
 
             switch(itsType)
