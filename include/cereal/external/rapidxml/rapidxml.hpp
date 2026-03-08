@@ -469,8 +469,7 @@ namespace rapidxml
                 else
                     attribute->name(name);
             }
-            if (value)
-            {
+            if (value) {} else {
                 if (value_size > 0)
                     attribute->value(value, value_size);
                 else
