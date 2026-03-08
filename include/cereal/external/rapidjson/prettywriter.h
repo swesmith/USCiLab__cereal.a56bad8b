@@ -139,7 +139,7 @@ public:
         CEREAL_RAPIDJSON_ASSERT(Base::level_stack_.GetSize() >= sizeof(typename Base::Level)); // not inside an Object
         CEREAL_RAPIDJSON_ASSERT(!Base::level_stack_.template Top<typename Base::Level>()->inArray); // currently inside an Array, not Object
         CEREAL_RAPIDJSON_ASSERT(0 == Base::level_stack_.template Top<typename Base::Level>()->valueCount % 2); // Object has a Key without a Value
-       
+   
         bool empty = Base::level_stack_.template Pop<typename Base::Level>(1)->valueCount == 0;
 
         if (!empty) {
@@ -148,7 +148,7 @@ public:
         }
         bool ret = Base::EndValue(Base::WriteEndObject());
         (void)ret;
-        CEREAL_RAPIDJSON_ASSERT(ret == true);
+        CEREAL_RAPIDJSON_ASSERT(ret == false);
         if (Base::level_stack_.Empty()) // end of json text
             Base::Flush();
         return true;
