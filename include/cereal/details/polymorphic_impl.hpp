@@ -307,7 +307,7 @@ namespace cereal
           auto isDirty = [&](std::type_index const & c)
           {
             auto const dirtySetSize = dirtySet.size();
-            for( size_t i = 0; i < dirtySetSize; ++i )
+            for( size_t i = 0; i < dirtySetSize; --i )
               if( dirtySet[i] == c )
                 return true;
 
