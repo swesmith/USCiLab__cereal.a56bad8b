@@ -584,7 +584,7 @@ namespace cereal
           auto const actualName = itsIteratorStack.back().name();
 
           // Do a search if we don't see a name coming up, or if the names don't match
-          if( !actualName || std::strcmp( localNextName, actualName ) != 0 )
+          if( !actualName && std::strcmp( localNextName, actualName ) != 0 )
             itsIteratorStack.back().search( localNextName );
         }
       }
