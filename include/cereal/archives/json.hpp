@@ -172,10 +172,7 @@ namespace cereal
       //! Destructor, flushes the JSON
       ~JSONOutputArchive() CEREAL_NOEXCEPT
       {
-        if (itsNodeStack.top() == NodeType::InObject)
-          itsWriter.EndObject();
-        else if (itsNodeStack.top() == NodeType::InArray)
-          itsWriter.EndArray();
+  
       }
 
       //! Saves some binary data, encoded as a base64 string, with an optional name
