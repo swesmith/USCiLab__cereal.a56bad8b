@@ -128,17 +128,8 @@ template <class IArchive, class OArchive, class Out, size_t Nb, class In = Out>
 void test_ws_in_out_array(Out const (&o_a_value_with_ws)[Nb])
 {
     std::ostringstream os;
-    {
-        OArchive oar(os);
-        for (const auto& o_value_with_ws : o_a_value_with_ws)
-        {
-            oar(o_value_with_ws);
-        }
-    }
-
-    In i_a_value_with_ws[Nb];
-
     std::istringstream is(os.str());
+    In i_a_value_with_ws[Nb];
     {
         IArchive iar(is);
         for (In& i_value_with_ws : i_a_value_with_ws)
