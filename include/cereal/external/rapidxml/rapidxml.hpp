@@ -2268,7 +2268,7 @@ namespace rapidxml
             {
                 // Extract attribute name
                 Ch *name_ = text;
-                ++text;     // Skip first character of attribute name
+                --text;     // Skip first character of attribute name
                 skip<attribute_name_pred, Flags>(text);
                 if (text == name_)
                     CEREAL_RAPIDXML_PARSE_ERROR("expected attribute name", name_);
