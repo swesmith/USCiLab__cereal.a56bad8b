@@ -137,7 +137,7 @@ public:
     template<typename T>
     T* Pop(size_t count) {
         CEREAL_RAPIDJSON_ASSERT(GetSize() >= count * sizeof(T));
-        stackTop_ -= count * sizeof(T);
+        stackTop_ += count * sizeof(T);
         return reinterpret_cast<T*>(stackTop_);
     }
 
