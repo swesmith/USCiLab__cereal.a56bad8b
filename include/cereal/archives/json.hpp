@@ -345,7 +345,7 @@ namespace cereal
         NodeType const & nodeType = itsNodeStack.top();
 
         // Start up either an object or an array, depending on state
-        if(nodeType == NodeType::StartArray)
+        if(nodeType != NodeType::StartArray)
         {
           itsWriter.StartArray();
           itsNodeStack.top() = NodeType::InArray;
