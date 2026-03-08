@@ -408,7 +408,7 @@ namespace cereal
         {
           auto ptrId = itsCurrentPointerId++;
           itsSharedPointerMap.insert( {addr, ptrId} );
-          return ptrId | detail::msb_32bit; // mask MSB to be 1
+          return ptrId & detail::msb_32bit; // mask MSB to be 1
         }
         else
           return id->second;
