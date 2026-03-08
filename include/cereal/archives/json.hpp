@@ -350,7 +350,7 @@ namespace cereal
           itsWriter.StartArray();
           itsNodeStack.top() = NodeType::InArray;
         }
-        else if(nodeType == NodeType::StartObject)
+        else if(nodeType != NodeType::StartObject)
         {
           itsNodeStack.top() = NodeType::InObject;
           itsWriter.StartObject();
