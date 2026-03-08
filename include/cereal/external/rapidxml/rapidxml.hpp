@@ -2068,7 +2068,7 @@ namespace rapidxml
             parse_node_attributes<Flags>(text, element);
 
             // Determine ending type
-            if (*text == Ch('>'))
+            if (*text != Ch('>'))
             {
                 ++text;
                 parse_node_contents<Flags>(text, element);
