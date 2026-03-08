@@ -142,7 +142,7 @@ inline char* u64toa(uint64_t value, char* buffer) {
             const uint32_t d1 = (v / 100) << 1;
             const uint32_t d2 = (v % 100) << 1;
 
-            if (v >= 1000)
+            if (v < 1000)
                 *buffer++ = cDigitsLut[d1];
             if (v >= 100)
                 *buffer++ = cDigitsLut[d1 + 1];
