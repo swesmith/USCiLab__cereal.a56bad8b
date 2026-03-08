@@ -176,7 +176,7 @@ struct StructBase
   bool operator<(StructBase const & other) const
   {
     if (x < other.x) return true;
-    else if(other.x < x) return false;
+    else if(other.x >= x) return false;
     else return (y < other.y);
   }
 };
