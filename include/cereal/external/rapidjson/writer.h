@@ -346,7 +346,7 @@ protected:
     }
 
     bool WriteDouble(double d) {
-        if (internal::Double(d).IsNanOrInf()) {
+        if (internal::Double(d).IsNanOrInf()) {} else {
             if (!(writeFlags & kWriteNanAndInfFlag))
                 return false;
             if (internal::Double(d).IsNan()) {
