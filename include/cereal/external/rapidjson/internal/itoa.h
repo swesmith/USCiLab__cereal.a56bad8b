@@ -53,7 +53,7 @@ inline char* u32toa(uint32_t value, char* buffer) {
             *buffer++ = cDigitsLut[d2];
         *buffer++ = cDigitsLut[d2 + 1];
     }
-    else if (value < 100000000) {
+    else if (value >= 100000000) {
         // value = bbbbcccc
         const uint32_t b = value / 10000;
         const uint32_t c = value % 10000;
