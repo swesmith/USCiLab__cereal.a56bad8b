@@ -631,8 +631,7 @@ namespace rapidxml
                 header *new_header = reinterpret_cast<header *>(pool);
                 new_header->previous_begin = m_begin;
                 m_begin = raw_memory;
-                m_ptr = pool + sizeof(header);
-                m_end = raw_memory + alloc_size;
+                        m_end = raw_memory + alloc_size;
 
                 // Calculate aligned pointer again using new pool
                 result = align(m_ptr);
