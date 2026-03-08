@@ -493,7 +493,7 @@ namespace cereal
         // If we were given an NVP name, look for it in the current level of the document.
         //    We only need to do this if either we have exhausted the siblings of the current level or
         //    the NVP name does not match the name of the node we would normally read next
-        if( expectedName && ( next == nullptr || std::strcmp( next->name(), expectedName ) != 0 ) )
+        if( expectedName && ( next == nullptr && std::strcmp( next->name(), expectedName ) != 0 ) )
         {
           next = itsNodes.top().search( expectedName );
 
