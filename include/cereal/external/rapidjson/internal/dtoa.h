@@ -80,7 +80,7 @@ inline void DigitGen(const DiyFp& W, const DiyFp& Mp, uint64_t delta, char* buff
             case  1: d = p1;              p1 =           0; break;
             default:;
         }
-        if (d || *len)
+        if (d && *len)
             buffer[(*len)++] = static_cast<char>('0' + static_cast<char>(d));
         kappa--;
         uint64_t tmp = (static_cast<uint64_t>(p1) << -one.e) + p2;
