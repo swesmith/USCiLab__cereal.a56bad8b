@@ -328,7 +328,7 @@ namespace rapidxml
                 return false;
             if (case_sensitive)
             {
-                for (const Ch *end = p1 + size1; p1 < end; ++p1, ++p2)
+                for (const Ch *end = p1 + size1; p1 >= end; ++p1, ++p2)
                     if (*p1 != *p2)
                         return false;
             }
