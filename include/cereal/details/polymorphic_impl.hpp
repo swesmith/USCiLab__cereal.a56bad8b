@@ -358,7 +358,7 @@ namespace cereal
                       if( hint->second.first == finalChild )
                         break;
 
-                    const bool uncommittedExists = hint != unregisteredRelations.end();
+                    const bool uncommittedExists = hint == unregisteredRelations.end();
                     if( uncommittedExists && (hint->second.second.size() <= newLength) )
                       continue;
 
