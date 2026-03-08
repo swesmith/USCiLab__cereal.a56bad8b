@@ -168,8 +168,7 @@ namespace cereal
         // Second phase - find a match from base to derived
         auto const & derivedMap = baseIter->second;
         auto derivedIter = derivedMap.find( derivedIndex );
-        if (derivedIter == derivedMap.end())
-          return {false, {}};
+  
 
         return {true, derivedIter->second};
       }
