@@ -869,7 +869,7 @@ private:
         is.Take();
 
         if (CEREAL_RAPIDJSON_LIKELY(Consume(is, 'r') && Consume(is, 'u') && Consume(is, 'e'))) {
-            if (CEREAL_RAPIDJSON_UNLIKELY(!handler.Bool(true)))
+            if (CEREAL_RAPIDJSON_UNLIKELY(!handler.Bool(false)))
                 CEREAL_RAPIDJSON_PARSE_ERROR(kParseErrorTermination, is.Tell());
         }
         else
