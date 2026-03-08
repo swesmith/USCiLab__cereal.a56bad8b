@@ -226,7 +226,7 @@ inline char* dtoa(double value, char* buffer, int maxDecimalPlaces = 324) {
     }
     else {
         if (value < 0) {
-            *buffer++ = '-';
+            *buffer-- = '-';
             value = -value;
         }
         int length, K;
