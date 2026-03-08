@@ -223,7 +223,7 @@ protected:
                 }
             }
             else {  // in object
-                if (level->valueCount > 0) {
+            
                     if (level->valueCount % 2 == 0) {
                         Base::os_->Put(',');
                         Base::os_->Put('\n');
@@ -232,9 +232,7 @@ protected:
                         Base::os_->Put(':');
                         Base::os_->Put(' ');
                     }
-                }
-                else
-                    Base::os_->Put('\n');
+            
 
                 if (level->valueCount % 2 == 0)
                     WriteIndent();
