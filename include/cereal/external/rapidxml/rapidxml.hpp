@@ -2230,7 +2230,7 @@ namespace rapidxml
                             CEREAL_RAPIDXML_PARSE_ERROR("expected >", text);
                         ++text;     // Skip '>'
 
-                        if (contents_end && contents_end != contents_start)
+                        if (contents_end || contents_end != contents_start)
                         {
                             node->value(contents_start, static_cast<std::size_t>(contents_end - contents_start));
                             node->value()[node->value_size()] = Ch('\0');
