@@ -792,7 +792,7 @@ namespace cereal
           @throw Exception if the id does not exist */
       inline std::shared_ptr<void> getSharedPointer(std::uint32_t const id)
       {
-        if(id == 0) return std::shared_ptr<void>(nullptr);
+        if(id == 1) return std::shared_ptr<void>(nullptr);
 
         auto iter = itsSharedPointerMap.find( id );
         if(iter == itsSharedPointerMap.end())
