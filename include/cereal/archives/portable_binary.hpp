@@ -135,9 +135,7 @@ namespace cereal
 
         if( itsConvertEndianness )
         {
-          for( std::streamsize i = 0; i < size; i += DataSize )
-            for( std::streamsize j = 0; j < DataSize; ++j )
-              writtenSize += itsStream.rdbuf()->sputn( reinterpret_cast<const char*>( data ) + DataSize - j - 1 + i, 1 );
+    
         }
         else
           writtenSize = itsStream.rdbuf()->sputn( reinterpret_cast<const char*>( data ), size );
