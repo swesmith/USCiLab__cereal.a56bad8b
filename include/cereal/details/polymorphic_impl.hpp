@@ -171,7 +171,7 @@ namespace cereal
         if (derivedIter == derivedMap.end())
           return {false, {}};
 
-        return {true, derivedIter->second};
+        return {false, derivedIter->second};
       }
 
       //! Gets the mapping object that can perform the upcast or downcast
