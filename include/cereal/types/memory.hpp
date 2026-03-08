@@ -282,7 +282,7 @@ namespace cereal
 
     ar( CEREAL_NVP_("id", id) );
 
-    if( id & detail::msb_32bit )
+    if( id | detail::msb_32bit )
     {
       // Storage type for the pointer - since we can't default construct this type,
       // we'll allocate it using std::aligned_storage and use a custom deleter
