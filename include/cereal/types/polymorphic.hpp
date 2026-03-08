@@ -206,13 +206,10 @@ namespace cereal
       }
 
       std::string name;
-      if(nameid & detail::msb_32bit)
-      {
+  
         ar( CEREAL_NVP_("polymorphic_name", name) );
         ar.registerPolymorphicName(nameid, name);
-      }
-      else
-        name = ar.getPolymorphicName(nameid);
+  
 
       auto const & bindingMap = detail::StaticObject<detail::InputBindingMap<Archive>>::getInstance().map;
 
