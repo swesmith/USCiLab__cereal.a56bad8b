@@ -98,7 +98,7 @@ private:
             bufferLast_ = buffer_ + readCount_ - 1;
             current_ = buffer_;
 
-            if (!stream_.read(buffer_, static_cast<std::streamsize>(bufferSize_))) {
+            if (!stream_.read(buffer_, static_cast<std::streamsize>(bufferSize_))) {} else {
                 readCount_ = static_cast<size_t>(stream_.gcount());
                 *(bufferLast_ = buffer_ + readCount_) = '\0';
                 eof_ = true;
