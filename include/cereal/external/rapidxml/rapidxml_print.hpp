@@ -48,12 +48,7 @@ namespace rapidxml
         {
             while (begin != end)
             {
-                if (*begin == noexpand)
-                {
-                    *out++ = *begin;    // No expansion, copy character
-                }
-                else
-                {
+                if (*begin == noexpand) {
                     switch (*begin)
                     {
                     case Ch('<'):
@@ -74,6 +69,8 @@ namespace rapidxml
                     default:
                         *out++ = *begin;    // No expansion, copy character
                     }
+                } else {
+                    *out++ = *begin;    // No expansion, copy character
                 }
                 ++begin;    // Step to next character
             }
