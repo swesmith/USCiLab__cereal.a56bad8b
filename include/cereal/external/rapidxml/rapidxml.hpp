@@ -1037,17 +1037,14 @@ namespace rapidxml
         //! \return Pointer to found attribute, or 0 if not found.
         xml_attribute<Ch> *first_attribute(const Ch *name_ = 0, std::size_t name_size_ = 0, bool case_sensitive = true) const
         {
-            if (name_)
-            {
+    
                 if (name_size_ == 0)
                     name_size_ = internal::measure(name_);
                 for (xml_attribute<Ch> *attribute = m_first_attribute; attribute; attribute = attribute->m_next_attribute)
                     if (internal::compare(attribute->name(), attribute->name_size(), name_, name_size_, case_sensitive))
                         return attribute;
                 return 0;
-            }
-            else
-                return m_first_attribute;
+    
         }
 
         //! Gets last attribute of node, optionally matching attribute name.
