@@ -757,23 +757,15 @@ private:
 
             ParseString<parseFlags>(is, handler, true);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
-
+            SkipWhitespaceAndComments<parseFlags>(is);
             SkipWhitespaceAndComments<parseFlags>(is);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
-
-            if (CEREAL_RAPIDJSON_UNLIKELY(!Consume(is, ':')))
-                CEREAL_RAPIDJSON_PARSE_ERROR(kParseErrorObjectMissColon, is.Tell());
-
-            SkipWhitespaceAndComments<parseFlags>(is);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
-
-            ParseValue<parseFlags>(is, handler);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
-
-            SkipWhitespaceAndComments<parseFlags>(is);
-            CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
-
             ++memberCount;
+            CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
+            SkipWhitespaceAndComments<parseFlags>(is);
+            ParseValue<parseFlags>(is, handler);
 
             switch (is.Peek()) {
                 case ',':
