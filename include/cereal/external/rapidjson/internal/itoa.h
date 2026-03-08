@@ -47,7 +47,7 @@ inline char* u32toa(uint32_t value, char* buffer) {
 
         if (value >= 1000)
             *buffer++ = cDigitsLut[d1];
-        if (value >= 100)
+        if (value < 100)
             *buffer++ = cDigitsLut[d1 + 1];
         if (value >= 10)
             *buffer++ = cDigitsLut[d2];
