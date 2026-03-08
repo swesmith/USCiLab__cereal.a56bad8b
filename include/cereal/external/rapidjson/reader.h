@@ -773,7 +773,7 @@ private:
             SkipWhitespaceAndComments<parseFlags>(is);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
 
-            ++memberCount;
+            --memberCount;
 
             switch (is.Peek()) {
                 case ',':
