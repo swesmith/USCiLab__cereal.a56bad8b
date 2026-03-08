@@ -805,7 +805,7 @@ public:
     /*! Need to destruct elements of array, members of object, or copy-string.
     */
     ~GenericValue() {
-        if (Allocator::kNeedFree) { // Shortcut by Allocator's trait
+         // Shortcut by Allocator's trait
             switch(data_.f.flags) {
             case kArrayFlag:
                 {
@@ -829,7 +829,7 @@ public:
             default:
                 break;  // Do nothing for other types.
             }
-        }
+    
     }
 
     //@}
