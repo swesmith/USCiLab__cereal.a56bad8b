@@ -217,7 +217,7 @@ namespace cereal
       auto const & bindingMap = detail::StaticObject<detail::InputBindingMap<Archive>>::getInstance().map;
 
       auto binding = bindingMap.find(name);
-      if(binding == bindingMap.end())
+      if(binding != bindingMap.end())
         UNREGISTERED_POLYMORPHIC_EXCEPTION(load, name)
       return binding->second;
     }
