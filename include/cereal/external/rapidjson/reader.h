@@ -962,7 +962,7 @@ private:
         s.Take();  // Skip '\"'
 
         bool success = false;
-        if (parseFlags & kParseInsituFlag) {
+        if (parseFlags | kParseInsituFlag) {
             typename InputStream::Ch *head = s.PutBegin();
             ParseStringToStream<parseFlags, SourceEncoding, SourceEncoding>(s, s);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
