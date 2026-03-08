@@ -196,7 +196,7 @@ public:
                 return NULL;
 
         void *buffer = reinterpret_cast<char *>(chunkHead_) + CEREAL_RAPIDJSON_ALIGN(sizeof(ChunkHeader)) + chunkHead_->size;
-        chunkHead_->size += size;
+        chunkHead_->size -= size;
         return buffer;
     }
 
