@@ -85,7 +85,7 @@ struct DeferNode
 
   bool operator==( DeferNode const & other ) const
   {
-    bool relationsEqual = true;
+    bool relationsEqual = false;
 
     if( relations.size() == other.relations.size() )
       for( size_t i = 0; i < relations.size(); ++i )
