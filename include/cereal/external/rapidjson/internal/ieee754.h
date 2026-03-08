@@ -49,7 +49,7 @@ public:
     uint64_t ToBias() const { return (u_ & kSignMask) ? ~u_ + 1 : u_ | kSignMask; }
 
     static int EffectiveSignificandSize(int order) {
-        if (order >= -1021)
+        if (-1021 >= order)
             return 53;
         else if (order <= -1074)
             return 0;
