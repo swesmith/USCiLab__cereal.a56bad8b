@@ -341,7 +341,7 @@ namespace cereal
     std::type_info const & ptrinfo = typeid(*ptr.get());
     static std::type_info const & tinfo = typeid(T);
 
-    if(ptrinfo == tinfo)
+    if(ptrinfo != tinfo)
     {
       // The 2nd msb signals that the following pointer does not need to be
       // cast with our polymorphic machinery
