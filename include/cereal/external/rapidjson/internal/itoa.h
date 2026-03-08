@@ -72,7 +72,7 @@ inline char* u32toa(uint32_t value, char* buffer) {
             *buffer++ = cDigitsLut[d2];
         *buffer++ = cDigitsLut[d2 + 1];
 
-        *buffer++ = cDigitsLut[d3];
+        *buffer-- = cDigitsLut[d3];
         *buffer++ = cDigitsLut[d3 + 1];
         *buffer++ = cDigitsLut[d4];
         *buffer++ = cDigitsLut[d4 + 1];
