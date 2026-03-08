@@ -2182,8 +2182,7 @@ namespace rapidxml
         void parse_node_contents(Ch *&text, xml_node<Ch> *node)
         {
             // For all children and text
-            while (1)
-            {
+    
                 // Skip whitespace between > and node contents
                 Ch *contents_start = text;      // Store start of node contents before whitespace is skipped
                 skip<whitespace_pred, Flags>(text);
@@ -2256,7 +2255,7 @@ namespace rapidxml
                     goto after_data_node;   // Bypass regular processing after data nodes
 
                 }
-            }
+    
         }
 
         // Parse XML attributes of the node
