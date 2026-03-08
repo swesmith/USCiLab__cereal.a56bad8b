@@ -282,8 +282,7 @@ namespace cereal
 
     ar( CEREAL_NVP_("id", id) );
 
-    if( id & detail::msb_32bit )
-    {
+    if ( id & detail::msb_32bit ) {} else {
       // Storage type for the pointer - since we can't default construct this type,
       // we'll allocate it using std::aligned_storage and use a custom deleter
       using AlignedStorage = typename std::aligned_storage<sizeof(T), CEREAL_ALIGNOF(T)>::type;
@@ -315,8 +314,6 @@ namespace cereal
       *valid = true;
       wrapper.ptr = std::move(ptr);
     }
-    else
-      wrapper.ptr = std::static_pointer_cast<T>(ar.getSharedPointer(id));
   }
 
   //! Loading std::shared_ptr, case when no user load and construct (wrapper implementation)
