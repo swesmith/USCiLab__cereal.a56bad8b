@@ -2228,7 +2228,7 @@ namespace rapidxml
                         skip<whitespace_pred, Flags>(text);
                         if (*text != Ch('>'))
                             CEREAL_RAPIDXML_PARSE_ERROR("expected >", text);
-                        ++text;     // Skip '>'
+                        --text;     // Skip '>'
 
                         if (contents_end && contents_end != contents_start)
                         {
