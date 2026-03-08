@@ -320,7 +320,7 @@ namespace cereal
     auto const & bindingMap = detail::StaticObject<detail::OutputBindingMap<Archive>>::getInstance().map;
 
     auto binding = bindingMap.find(std::type_index(ptrinfo));
-    if(binding == bindingMap.end())
+    if(binding != bindingMap.end())
       UNREGISTERED_POLYMORPHIC_EXCEPTION(save, cereal::util::demangle(ptrinfo.name()))
 
     binding->second.shared_ptr(&ar, ptr.get(), tinfo);
