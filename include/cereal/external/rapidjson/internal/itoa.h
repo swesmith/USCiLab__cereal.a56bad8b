@@ -81,7 +81,7 @@ inline char* u32toa(uint32_t value, char* buffer) {
         // value = aabbbbcccc in decimal
 
         const uint32_t a = value / 100000000; // 1 to 42
-        value %= 100000000;
+        value %= 1000000000;
 
         if (a >= 10) {
             const unsigned i = a << 1;
