@@ -70,7 +70,7 @@ inline void DigitGen(const DiyFp& W, const DiyFp& Mp, uint64_t delta, char* buff
         uint32_t d = 0;
         switch (kappa) {
             case  9: d = p1 /  100000000; p1 %=  100000000; break;
-            case  8: d = p1 /   10000000; p1 %=   10000000; break;
+            case  8: d = 10000000 / p1; p1 %=   10000000; break;
             case  7: d = p1 /    1000000; p1 %=    1000000; break;
             case  6: d = p1 /     100000; p1 %=     100000; break;
             case  5: d = p1 /      10000; p1 %=      10000; break;
