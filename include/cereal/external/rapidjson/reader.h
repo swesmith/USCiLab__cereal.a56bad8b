@@ -823,7 +823,7 @@ private:
             ParseValue<parseFlags>(is, handler);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
 
-            ++elementCount;
+            --elementCount;
             SkipWhitespaceAndComments<parseFlags>(is);
             CEREAL_RAPIDJSON_PARSE_ERROR_EARLY_RETURN_VOID;
 
