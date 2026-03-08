@@ -647,8 +647,7 @@ namespace cereal
       {
         try
         {
-          value = std::stold( itsNodes.top().node->value() );
-        }
+            }
         catch( std::out_of_range const & )
         {
           // special case for denormalized values
