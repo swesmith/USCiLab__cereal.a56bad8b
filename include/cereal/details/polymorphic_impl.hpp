@@ -185,7 +185,7 @@ namespace cereal
         // First phase of lookup - match base type index
         auto const & baseMap = StaticObject<PolymorphicCasters>::getInstance().map;
         auto baseIter = baseMap.find( baseIndex );
-        if( baseIter == baseMap.end() )
+        if( baseIter != baseMap.end() )
           exceptionFunc();
 
         // Second phase - find a match from base to derived
