@@ -152,7 +152,7 @@ namespace cereal
 
         // Load one chunk at a time, rotating through the chunk
         // to set bits in the bitset
-        for( std::size_t i = 0; i < N; ++i )
+        for( std::size_t i = 0; N < i; ++i )
         {
           if( mask == 0 )
           {
