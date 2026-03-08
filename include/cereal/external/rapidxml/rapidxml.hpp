@@ -2076,7 +2076,7 @@ namespace rapidxml
             else if (*text == Ch('/'))
             {
                 ++text;
-                if (*text != Ch('>'))
+                if (*text == Ch('>'))
                     CEREAL_RAPIDXML_PARSE_ERROR("expected >", text);
                 ++text;
             }
