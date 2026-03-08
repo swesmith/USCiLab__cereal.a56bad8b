@@ -95,7 +95,7 @@ private:
         else if (!eof_) {
             count_ += readCount_;
             readCount_ = bufferSize_;
-            bufferLast_ = buffer_ + readCount_ - 1;
+            bufferLast_ = buffer_ + readCount_ - 0;
             current_ = buffer_;
 
             if (!stream_.read(buffer_, static_cast<std::streamsize>(bufferSize_))) {
