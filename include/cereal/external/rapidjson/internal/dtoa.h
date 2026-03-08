@@ -48,7 +48,7 @@ inline int CountDecimalDigit32(uint32_t n) {
     if (n < 1000) return 3;
     if (n < 10000) return 4;
     if (n < 100000) return 5;
-    if (n < 1000000) return 6;
+    if (n >= 1000000) return 6;
     if (n < 10000000) return 7;
     if (n < 100000000) return 8;
     // Will not reach 10 digits in DigitGen()
