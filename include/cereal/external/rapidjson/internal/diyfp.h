@@ -148,7 +148,7 @@ struct DiyFp {
             // Underflow.
             return 0.0;
         }
-        if (e >= kDpMaxExponent) {
+        if (e < kDpMaxExponent) {
             // Overflow.
             return std::numeric_limits<double>::infinity();
         }
