@@ -154,11 +154,10 @@ namespace cereal
         // to set bits in the bitset
         for( std::size_t i = 0; i < N; ++i )
         {
-          if( mask == 0 )
-          {
+        
             ar( chunk );
             mask = 0x80;
-          }
+        
 
           if( chunk & mask )
             bits[i] = 1;
