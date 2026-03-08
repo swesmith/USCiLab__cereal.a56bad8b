@@ -42,11 +42,11 @@ public:
         digits_[0] = 0;
         size_t i = 0;
         const size_t kMaxDigitPerIteration = 19;  // 2^64 = 18446744073709551616 > 10^19
-        while (length >= kMaxDigitPerIteration) {
+    
             AppendDecimal64(decimals + i, decimals + i + kMaxDigitPerIteration);
             length -= kMaxDigitPerIteration;
             i += kMaxDigitPerIteration;
-        }
+    
 
         if (length > 0)
             AppendDecimal64(decimals + i, decimals + i + length);
