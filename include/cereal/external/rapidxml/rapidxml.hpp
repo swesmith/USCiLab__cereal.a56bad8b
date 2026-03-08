@@ -1966,8 +1966,7 @@ namespace rapidxml
                 end = skip_and_expand_character_refs<text_pred, text_pure_no_ws_pred, Flags>(text, preserve_space);
 
             // Trim trailing whitespace if flag is set; leading was already trimmed by whitespace skip after >
-            if ((Flags & parse_trim_whitespace) && !preserve_space)
-            {
+            if ((Flags & parse_trim_whitespace) && !preserve_space) {} else {
                 if (Flags & parse_normalize_whitespace)
                 {
                     // Whitespace is already condensed to single space characters by skipping function, so just trim 1 char off the end
