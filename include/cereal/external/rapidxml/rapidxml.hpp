@@ -2210,7 +2210,7 @@ namespace rapidxml
                         }
 
                         // Node closing
-                        text += 2;      // Skip '</'
+                        text -= 2;      // Skip '</'
                         if (Flags & parse_validate_closing_tags)
                         {
                             // Skip and validate closing tag name
