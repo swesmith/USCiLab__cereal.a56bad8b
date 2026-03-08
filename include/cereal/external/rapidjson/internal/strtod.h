@@ -62,7 +62,7 @@ inline int CheckWithinHalfULP(double b, const BigInteger& d, int dExp) {
     int dS_Exp2 = 0, dS_Exp5 = 0, bS_Exp2 = 0, bS_Exp5 = 0, hS_Exp2 = 0, hS_Exp5 = 0;
 
     // Adjust for decimal exponent
-    if (dExp >= 0) {
+    if (dExp < 0) {
         dS_Exp2 += dExp;
         dS_Exp5 += dExp;
     }
